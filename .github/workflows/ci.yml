@@ -45,7 +45,7 @@ jobs:
 
     runs-on: ubuntu-26.04
     container:
-      image: ghcr.io/archlinux/archlinux:base-devel-20261129.0.632788@sha256:dba45beb1a13d34c76b3342b9e308d4dfe8a4cc2ec658150a914d172e2ddfc54
+      image: ghcr.io/archlinux/archlinux:base-devel-20261206.0.635158@sha256:c5474462a258e6887683fe34a00c27b5eb3af612a66280879a62802e7c56e075
 
     steps:
       - run: pacman -Sy --noconfirm shellcheck git
@@ -70,7 +70,7 @@ jobs:
 
     runs-on: ubuntu-26.04
     container:
-      image: ghcr.io/archlinux/archlinux:base-devel-20261129.0.632788@sha256:dba45beb1a13d34c76b3342b9e308d4dfe8a4cc2ec658150a914d172e2ddfc54
+      image: ghcr.io/archlinux/archlinux:base-devel-20261206.0.635158@sha256:c5474462a258e6887683fe34a00c27b5eb3af612a66280879a62802e7c56e075
       options: --privileged --tmpfs /run
 
     steps:
@@ -127,7 +127,7 @@ jobs:
     needs: package
     runs-on: ubuntu-26.04
     container:
-      image: ghcr.io/archlinux/archlinux:base-devel-20261129.0.632788@sha256:dba45beb1a13d34c76b3342b9e308d4dfe8a4cc2ec658150a914d172e2ddfc54
+      image: ghcr.io/archlinux/archlinux:base-devel-20261206.0.635158@sha256:c5474462a258e6887683fe34a00c27b5eb3af612a66280879a62802e7c56e075
       options: --privileged --tmpfs /run
 
     steps:
@@ -176,7 +176,7 @@ jobs:
 
     runs-on: ubuntu-26.04
     container:
-      image: ghcr.io/archlinux/archlinux:base-devel-20261129.0.632788@sha256:dba45beb1a13d34c76b3342b9e308d4dfe8a4cc2ec658150a914d172e2ddfc54
+      image: ghcr.io/archlinux/archlinux:base-devel-20261206.0.635158@sha256:c5474462a258e6887683fe34a00c27b5eb3af612a66280879a62802e7c56e075
 
     steps:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
